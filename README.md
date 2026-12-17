@@ -4,6 +4,9 @@ Reference implementation, test suite and benchmarks for the **Verifiable Data
 Space (VDS)** and the **Verifiable Anchor Delegation (VAD)**, as described in
 the accompanying paper.
 
+> **New to VDS?** A short visual walkthrough explains the problem and the design without reading the paper:
+> https://eunomiaupm.github.io/vds/
+
 - A **VDS** is a signed, content-addressed and versioned object that lists the
   trust anchors of a Data Space and the credential types it admits. Each new
   version names the one it supersedes and needs the signatures of a threshold
@@ -126,5 +129,5 @@ simplified:
 GPL-3.0 or later; see [`LICENSE`](LICENSE) and the header of each source file.
 
 To cite this software, use [`CITATION.cff`](CITATION.cff) (GitHub shows it as
-"Cite this repository"). The accompanying paper is under review; its reference
-will be added here once published.
+"Cite this repository"). The accompanying paper is available as a preprint:
+https://doi.org/10.2139/ssrn.7777199
